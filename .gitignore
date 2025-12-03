@@ -4,12 +4,16 @@
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
+[Mm]emoryCaptures/
 UserSettings/
-MemoryCaptures/
+.vs/
 *.csproj
-*.sln
-*.user
 *.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
 *.pidb
 *.booproj
 *.svd
@@ -17,8 +21,4 @@ MemoryCaptures/
 *.mdb
 *.opendb
 *.VC.db
-*.pidb.meta
-
-# OS junk
-.DS_Store
-Thumbs.db
+*.DS_Store
